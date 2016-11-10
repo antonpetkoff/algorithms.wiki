@@ -4,8 +4,8 @@
   - `g++` - GNU C++ Compiler
     - TODO: Compile with [this Makefile](../blob/master/Makefile)
   - `gdb` - GNU Debugger
-  - `vim`, `emacs`, `Sublime`, etc. - editor
-  - Debian/Ubuntu - `apt-get update && apt-get install g++ gdb`
+  - `vim`, `emacs`, `Sublime Text`, `Atom`, etc. - your favorite editor
+  - Debian/Ubuntu - `sudo apt-get update && sudo apt-get install g++ gdb`
 
 - Microsoft Windows
   - [Visual Studio (Community)](https://www.visualstudio.com/downloads/)
