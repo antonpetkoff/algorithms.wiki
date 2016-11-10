@@ -5,11 +5,12 @@
     - TODO: Compile with [this Makefile](../blob/master/Makefile)
   - `gdb` - GNU Debugger
   - `vim`, `emacs`, `Sublime`, etc. - editor
+  - Debian/Ubuntu - `apt-get update && apt-get install g++ gdb`
 
 - Microsoft Windows
   - [Visual Studio (Community)](https://www.visualstudio.com/downloads/)
 
-- macOS
+- Apple macOS
   - [XCode](https://developer.apple.com/xcode/)
 
 - Cross-platform IDEs
