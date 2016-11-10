@@ -2,7 +2,7 @@
 
 ## Preliminaries
 - C++
-  - Compiler
+  - Compiler - `g++`: GNU C++ Compiler
   - Debugger
   - Editor
 
