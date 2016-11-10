@@ -1,10 +1,9 @@
-## Conspectus
 
 ## Preliminaries
-- C++
-  - Compiler - `g++`: GNU C++ Compiler
-  - Debugger
-  - Editor
+- `g++` - GNU C++ Compiler
+  - TODO: Compile with [this Makefile](../blob/master/Makefile)
+- `gdb` - GNU Debugger
+- `vim` - Editor
 
 ## Stack
 
